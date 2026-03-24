@@ -1,0 +1,240 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family:Arial,sans-serif ;
+}
+
+.hero {
+background:url("/images/hero section.jpeg");
+background-size: cover;
+background-position: center;
+height: 100vh;
+display: flex;
+flex-direction: column;
+
+}
+.logo-container{
+    width: 10px;
+  height: auto;
+  margin-bottom: 30px;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+}
+
+.nav-links{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+}
+
+.hero-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-text h1{
+  font-size: 3rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.hero-text p{
+  color: black;
+}
+
+.about{
+  background-color: white;
+  width: 100%;
+}
+
+.aboutinner{
+  display: flex;
+  justify-content: space-around;
+  padding:80px 10%;
+  text-align: center;
+}
+
+.feature-item{
+  flex: 1;
+  padding: 20px;
+}
+
+.feature-item h2{
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.feature-item p{
+  color: #666;
+  line-height: 1.6;
+}
+
+.container{
+   background-color: #f4f4f4;
+   padding-bottom: 2%;
+.image-container{
+  background-color: #f4f4f4;
+  padding: 30px 5px;
+  display: flex;
+  justify-content: center;
+}
+
+.image-container img{
+  max-width: 600px;
+  width: 80%;
+  height: auto;
+}
+
+.feature2 h2{
+  text-align: center;
+}
+
+.feature2 p{
+  text-align: center;
+
+}
+.signup-btn{
+color: white;
+background-color: orange;
+padding: 8px 30px;
+font-size: 0.9rem;
+cursor:pointer;
+display: block;
+width:fit-content;
+text-transform: uppercase;
+border: none;
+font-weight: 800;
+margin:0 auto;
+}
+
+}
+.page{
+  background-color: white;
+  padding: 80px;
+  .client{
+  text-align: center;
+}
+}
+
+.testimonial{
+  background-color: #f4f4f4;
+   padding: 60px 10%;
+   text-align: center;
+}
+
+.testimonial-container{
+background-color: #f4f4f4;
+}
+
+.testimonialinner{
+display: flex;
+justify-content: space-around;
+text-align: left;
+font-size: 1.5rem;
+color: lightgray;
+}
+
+.profile-handle{
+color: #999;
+font-weight: bolder;
+}
+.symbol{
+color: #999;
+font-weight: bolder;
+}
+.newsletter{
+  background-color: orange;
+  padding: 60px 10%;
+    color: white;
+    text-align: center;
+  
+}
+
+.newsletter h2{
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
+.newsletter-form{
+display: flex;
+gap:15px;
+justify-content: center;
+align-items: center;
+}
+.newsletter-form input{
+border: none;
+border-radius: 25px;
+padding: 10px;
+width: 200px;
+}
+
+.newsletter-form button{
+  background-color: black;
+  color: white;
+  border-radius: 25px;
+  padding: 12px 40px;
+  cursor: pointer;
+
+}
+.site-footer{
+  background-color: black;
+ text-align: center;
+padding: 20px 10%;
+}
+
+.logo img{
+  width: 50px;
+  height: auto;
+  margin-bottom: 30px;
+
+}
+.footer-links{
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  justify-content: center;
+  margin-bottom: 30px;
+  
+}
+
+.footer-links a{
+  text-decoration: none;
+  color: lightgray;
+font-weight: bold;
+font-size: 0.9rem;
+
+}
+.copyright{
+  color: lightgray;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.copyright p1{
+  color: lightgray;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.copyright p2{
+  color: gray;
+  font-weight: bold;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
