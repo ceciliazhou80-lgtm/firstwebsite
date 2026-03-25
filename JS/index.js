@@ -13,11 +13,4 @@ console.log(a + "-" +b + "=" +(a-b));
 console.log(a + "*" +b + "=" +(a*b));
 console.log(a + "/" + b + "=" +(a/b));
 
-function add task (){
-    let task = document.getElementById("task").value;
-    let list = document.getElementById("list");
-    let li = document.createElement("li");
-    li.textContent = task;
-    list.appendChild(li);
-    document.getElementById("list").appendChild(li);
-}
+
