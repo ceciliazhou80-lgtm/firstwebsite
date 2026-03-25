@@ -56,6 +56,10 @@ flex-direction: column;
 
 .hero-text p{
   color: black;
+  font-size: 2rem;
+  font-weight: 0;
+  text-transform: uppercase;
+  margin: 0;
 }
 
 .about{
